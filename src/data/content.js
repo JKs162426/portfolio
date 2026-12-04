@@ -32,7 +32,7 @@ const content = {
       stats: {
         projects: { label: "Projects with demos", detail: "Each one with code and a demo" },
         clients: { label: "Real client in production", detail: "Detalles DanKar · Venezuela" },
-        hackathon: { label: "NASA Space Apps", detail: "Lunar Landing Site Navigator" },
+        hackathons: { label: "Hackathons in 2026", detail: "NASA Space Apps · MLH Global Hack Week" },
         languages: { label: "Bilingual", detail: "Apps in Spanish and English", spoken: "Spanish and English" },
       },
     },
@@ -386,7 +386,7 @@ const content = {
       stats: {
         projects: { label: "Proyectos con demo", detail: "Cada uno con código y demo" },
         clients: { label: "Cliente real en producción", detail: "Detalles DanKar · Venezuela" },
-        hackathon: { label: "NASA Space Apps", detail: "Lunar Landing Site Navigator" },
+        hackathons: { label: "Hackatones en 2026", detail: "NASA Space Apps · MLH Global Hack Week" },
         languages: { label: "Bilingüe", detail: "Apps en español e inglés", spoken: "Español e inglés" },
       },
     },
