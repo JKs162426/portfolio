@@ -70,6 +70,7 @@ const content = {
         matchday: "Matchday dashboard showing Premier League standings and competition navigation.",
         glossia: "Glossia sign-in screen with email and Google options.",
         lunar: "Lunar landing site comparison dashboard with candidate sites, rankings, and sunlight charts.",
+        simpledev: "SimpleDev lesson page explaining a for loop with each part highlighted in its own color.",
         gymlog: "GymLog landing page with workout metrics and a log-workout action.",
         sacrament: "Sacrament Meeting Program page listing current and past meeting programs.",
       },
@@ -79,6 +80,7 @@ const content = {
         concept: "Concept project",
         team: "Team project",
         hackathon: "NASA Space Apps",
+        mlh: "MLH Hack Week",
       },
       notes: {
         glossia: "Free hosting: outside US business hours the first load can take up to a minute.",
@@ -108,6 +110,11 @@ const content = {
           { label: "Need", text: "Compare lunar south-pole sites for sunlight and direct-to-Earth communication windows." },
           { label: "Built", text: "A tool that ranks and charts up to four sites over 7 days to a year, and finds the longest night a battery has to survive." },
           { label: "Validation", text: "Server-side calculations checked against NASA/JPL SPICE data to within 0.005°." },
+        ],
+        simpledev: [
+          { label: "Need", text: "Teach the for loop, in Spanish, to people who have never written code." },
+          { label: "Built", text: "A one-page lesson in three steps: a color-coded explanation, a live example you can change, and a 3-question quiz with instant feedback." },
+          { label: "Context", text: "Built during MLH Global Hack Week: Builders Week (November 2026), with screen-reader announcements and reduced-motion support." },
         ],
         gymlog: [
           { label: "Need", text: "Record workouts and review recent training." },
@@ -417,6 +424,7 @@ const content = {
         matchday: "Panel de Matchday con la clasificación de la Premier League y navegación de competiciones.",
         glossia: "Pantalla de inicio de sesión de Glossia con opciones de email y Google.",
         lunar: "Panel para comparar sitios de alunizaje con ubicaciones candidatas, clasificación y gráficos solares.",
+        simpledev: "Lección de SimpleDev que explica un bucle for con cada parte resaltada en su propio color.",
         gymlog: "Página de GymLog con métricas de entrenamiento y una opción para registrar una sesión.",
         sacrament: "Página de programas de reunión sacramental con reuniones actuales y anteriores.",
       },
@@ -426,6 +434,7 @@ const content = {
         concept: "Proyecto de concepto",
         team: "Proyecto en equipo",
         hackathon: "NASA Space Apps",
+        mlh: "MLH Hack Week",
       },
       notes: {
         glossia: "Alojamiento gratuito: fuera del horario laboral de EE. UU. la primera carga puede tardar hasta un minuto.",
@@ -455,6 +464,11 @@ const content = {
           { label: "Necesidad", text: "Comparar sitios del polo sur lunar según ventanas de luz solar y comunicación directa con la Tierra." },
           { label: "Construí", text: "Una herramienta que ordena y grafica hasta cuatro sitios en periodos de 7 días a un año, y calcula la noche más larga que tendría que aguantar la batería." },
           { label: "Validación", text: "Cálculos en el servidor contrastados con datos SPICE de NASA/JPL con tolerancia de 0,005°." },
+        ],
+        simpledev: [
+          { label: "Necesidad", text: "Enseñar el bucle for, en español, a personas que nunca han programado." },
+          { label: "Construí", text: "Una lección de una página en tres pasos: explicación con colores, un ejemplo en vivo que se puede modificar y un quiz de 3 preguntas con respuesta inmediata." },
+          { label: "Contexto", text: "Hecho durante la MLH Global Hack Week: Builders Week (noviembre de 2026), con avisos para lectores de pantalla y respeto a la reducción de movimiento." },
         ],
         gymlog: [
           { label: "Necesidad", text: "Registrar entrenamientos y revisar la actividad reciente." },

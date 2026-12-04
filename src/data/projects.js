@@ -4,7 +4,7 @@
 // La captura de cada tarjeta es public/projects/{key}.webp (960×600).
 // caseStudy: ruta interna al caso de estudio (textos en data/caseStudies.js).
 // badge: "client" (cliente real) · "concept" (proyecto de concepto) · "team"
-// · "hackathon" (NASA Space Apps)
+// · "hackathon" (NASA Space Apps) · "mlh" (MLH Global Hack Week)
 export const featured = [
   {
     key: "dankar",
@@ -48,6 +48,14 @@ export const more = [
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Recharts", "astronomy-engine", "Vitest"],
     github: "https://github.com/JKs162426/lunar-landing-site-navigator",
     live: "https://lunar-landing-site-navigator-indol.vercel.app",
+  },
+  {
+    key: "simpledev",
+    title: "SimpleDev",
+    badge: "mlh",
+    tags: ["React", "TypeScript", "Vite", "a11y"],
+    github: "https://github.com/JKs162426/simpledev",
+    live: "https://simpledev-ten.vercel.app",
   },
   {
     key: "gymlog",
