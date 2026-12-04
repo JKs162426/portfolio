@@ -11,7 +11,7 @@ const projects = [...featured, ...more]
 const STATS = [
   { key: 'projects', value: String(projects.length) },
   { key: 'clients', value: String(projects.filter((p) => p.badge === 'client').length) },
-  { key: 'hackathon', value: '2026' },
+  { key: 'hackathons', value: String(projects.filter((p) => ['hackathon', 'mlh'].includes(p.badge)).length) },
   { key: 'languages', value: 'ES · EN' },
 ]
 

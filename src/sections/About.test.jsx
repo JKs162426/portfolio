@@ -41,10 +41,11 @@ describe("<About />", () => {
 
   it("las cifras salen de los datos de proyectos", () => {
     const clients = projects.filter((p) => p.badge === "client").length;
+    const hackathons = projects.filter((p) => ["hackathon", "mlh"].includes(p.badge)).length;
     expect(stats()).toEqual([
       ["Projects with demos", String(projects.length)],
       ["Real client in production", String(clients)],
-      ["NASA Space Apps", "2026"],
+      ["Hackathons in 2026", String(hackathons)],
       ["Bilingual", "Spanish and English"],
     ]);
   });
@@ -52,7 +53,7 @@ describe("<About />", () => {
   it("está en español si el idioma guardado es es", () => {
     localStorage.setItem("lang", JSON.stringify("es"));
     expect(stats().map(([label]) => label)).toEqual([
-      "Proyectos con demo", "Cliente real en producción", "NASA Space Apps", "Bilingüe",
+      "Proyectos con demo", "Cliente real en producción", "Hackatones en 2026", "Bilingüe",
     ]);
   });
 
@@ -65,7 +66,7 @@ describe("<About />", () => {
   });
 
   it.each(["en", "es"])("cada tarjeta tiene etiqueta y detalle en %s", (lang) => {
-    for (const key of ["projects", "clients", "hackathon", "languages"]) {
+    for (const key of ["projects", "clients", "hackathons", "languages"]) {
       const { label, detail } = content[lang].about.stats[key];
       expect(label && detail, `${lang}.about.stats.${key}`).toBeTruthy();
     }

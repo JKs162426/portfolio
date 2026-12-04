@@ -87,7 +87,7 @@ describe("<Projects />", () => {
     expect(titles).toEqual([
       "Detalles DanKar", "Accanto", "Matchday", "Glossia",
       "More projects",
-      "Lunar Landing Site Navigator", "GymLog", "Sacrament Meeting Program",
+      "Lunar Landing Site Navigator", "SimpleDev", "GymLog", "Sacrament Meeting Program",
     ]);
   });
 
@@ -100,6 +100,7 @@ describe("<Projects />", () => {
     expect(within(card("Accanto")).getByText("Concept project", badge)).toBeTruthy();
     expect(within(card("GymLog")).getByText("Team project", badge)).toBeTruthy();
     expect(within(card("Lunar Landing Site Navigator")).getByText("NASA Space Apps", badge)).toBeTruthy();
+    expect(within(card("SimpleDev")).getByText("MLH Hack Week", badge)).toBeTruthy();
     expect(card("Matchday").querySelector(".project-badge")).toBeNull();
   });
 
