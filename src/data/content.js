@@ -101,8 +101,8 @@ const content = {
         ],
         glossia: [
           { label: "Need", text: "Give language learners a guided way to practice and keep useful material close." },
-          { label: "Built", text: "An A1–A2 lesson path, flashcards, translator, saved favorites, and email or Google sign-in." },
-          { label: "Scope", text: "Eight languages; it started as my final project for WDD 330 at BYU-Idaho and grew into a second version." },
+          { label: "Built", text: "An A1–A2 path graded on the server, flashcards with spaced repetition (SM-2) that are read aloud, and Iris, an AI tutor powered by Gemini." },
+          { label: "Scope", text: "Nine languages, Japanese included; it started as my final project for WDD 330 at BYU-Idaho and grew into a second version." },
         ],
         lunar: [
           { label: "Need", text: "Compare lunar south-pole sites for sunlight and direct-to-Earth communication windows." },
@@ -448,8 +448,8 @@ const content = {
         ],
         glossia: [
           { label: "Necesidad", text: "Ofrecer a quienes estudian idiomas un camino guiado y herramientas de práctica." },
-          { label: "Construí", text: "Lecciones A1–A2, flashcards, traductor, favoritos e inicio de sesión por email o Google." },
-          { label: "Alcance", text: "Ocho idiomas; empezó como mi proyecto final de WDD 330 en BYU-Idaho y creció hasta una segunda versión." },
+          { label: "Construí", text: "Un camino A1–A2 calificado en el servidor, flashcards con repetición espaciada (SM-2) que se leen en voz alta, e Iris, un tutor con IA basado en Gemini." },
+          { label: "Alcance", text: "Nueve idiomas, japonés incluido; empezó como mi proyecto final de WDD 330 en BYU-Idaho y creció hasta una segunda versión." },
         ],
         lunar: [
           { label: "Necesidad", text: "Comparar sitios del polo sur lunar según ventanas de luz solar y comunicación directa con la Tierra." },

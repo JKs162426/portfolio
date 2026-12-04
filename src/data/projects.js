@@ -34,7 +34,7 @@ export const featured = [
   {
     key: "glossia",
     title: "Glossia",
-    tags: ["React", "Express", "MySQL", "Google OAuth"],
+    tags: ["React", "Express", "MySQL", "Gemini API", "Google OAuth", "Playwright"],
     github: "https://github.com/JKs162426/glossia-v2",
     live: "https://glossia-v2.onrender.com",
   },
