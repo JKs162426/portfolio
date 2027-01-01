@@ -15,7 +15,7 @@ export default function CaseStudy({ projectKey }) {
   const ui = caseStudies[lang].ui;
   const study = caseStudies[lang][projectKey];
   const badges = content[lang].projects.badges;
-  useDocumentTitle(`${project.title} · ${ui.label} | Jesus Figueroa`);
+  useDocumentTitle(`${project.title} · ${ui.label} | Jesus Figueroa`, study.intro);
 
   return (
     <article className="case">

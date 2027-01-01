@@ -42,7 +42,7 @@ export default function F1App() {
   const driverId = driverParam && DRIVER_ID.test(driverParam) ? driverParam : null;
   const depth = (location.state as ModalState | null)?.modalDepth ?? 0;
 
-  useDocumentTitle(t.docTitle(season));
+  useDocumentTitle(t.docTitle(season), t.docDescription(season));
 
   // patch: { clave: valor }; null o el valor por defecto borran el parámetro
   const update = useCallback(

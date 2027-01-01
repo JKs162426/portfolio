@@ -7,7 +7,7 @@ import StatusPage from "./StatusPage";
 function NotFound() {
   const { lang } = useLang();
   const t = content[lang].notFound;
-  useDocumentTitle(`404 | Jesus Figueroa`);
+  useDocumentTitle(`404 | Jesus Figueroa`, t.text);
 
   return (
     <StatusPage code="404" title={t.title} text={t.text}>

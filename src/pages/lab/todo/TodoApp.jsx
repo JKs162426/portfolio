@@ -5,6 +5,7 @@ import TodoList from "./TodoList";
 import TodoFooter from "./TodoFooter";
 import { readStorage, writeStorage } from "../../../hooks/useLocalStorage";
 import { useLang } from "../../../context/useLang";
+import { useDocumentTitle } from "../../../hooks/useDocumentTitle";
 import content from "../../../data/content";
 import "../../../styles/todo.css";
 
@@ -19,6 +20,7 @@ const FILTERS = {
 export default function TodoApp() {
   const { lang } = useLang();
   const t = content[lang].todo;
+  useDocumentTitle(`${t.title} | Jesus Figueroa`, t.sub);
 
   const [tasks, dispatch] = useReducer(todoReducer, [], () =>
     sanitizeTasks(readStorage(STORAGE_KEY, []))

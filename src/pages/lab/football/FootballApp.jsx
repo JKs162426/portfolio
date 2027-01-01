@@ -21,7 +21,7 @@ const DEFAULTS = { status: "all", page: 1, view: "table", league: DEFAULT_LEAGUE
 
 function FootballView() {
   const { t, league } = useFootball();
-  useDocumentTitle(t.docTitle(league.name));
+  useDocumentTitle(t.docTitle(league.name), t.sub);
 
   // Vista, filtros, página y partido abierto viven en la URL: se pueden
   // compartir, y "Atrás" vuelve a la vista anterior sin perder nada

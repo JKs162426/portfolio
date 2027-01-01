@@ -14,7 +14,7 @@ const LAB_PROJECTS = [
 export default function LabIndex() {
   const { lang } = useLang();
   const t = content[lang].lab;
-  useDocumentTitle(`${t.title} | Jesus Figueroa`);
+  useDocumentTitle(`${t.title} | Jesus Figueroa`, t.sub);
 
   return (
     <section className="lab-index">
