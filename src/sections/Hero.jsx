@@ -1,4 +1,3 @@
-import { useState, useEffect } from 'react'
 import '../styles/hero.css'
 import { useLang } from '../context/useLang'
 import content from '../data/content'
@@ -6,19 +5,6 @@ import content from '../data/content'
 function Hero() {
   const { lang } = useLang()
   const t = content[lang].hero
-  const [typed, setTyped] = useState('')
-  const fullName = 'Jesus'
-
-  useEffect(() => {
-    let i = 0
-    const interval = setInterval(() => {
-      setTyped(fullName.slice(0, i + 1))
-      i++
-      if (i >= fullName.length) clearInterval(interval)
-    }, 120)
-    return () => clearInterval(interval)
-  }, [])
-
   return (
     <section className="hero" id="home">
       <div className="hero-grid" />
@@ -26,8 +12,7 @@ function Hero() {
       <div className="hero-content">
         <div className="hero-tag">{t.tag}</div>
         <h1 className="hero-name">
-          {typed}<span className="accent">.</span>
-          <span className="cursor-blink" />
+          Jesus<span className="accent">.</span>
         </h1>
         <p className="hero-role">
           <span className="highlight">React · Node.js · PostgreSQL</span>

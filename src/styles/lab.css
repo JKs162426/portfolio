@@ -67,7 +67,6 @@
 .lab-card:focus-visible {
   border-color: var(--accent);
   transform: translateY(-4px);
-  outline: none;
 }
 
 .lab-card-num {

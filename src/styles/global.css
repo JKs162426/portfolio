@@ -3,7 +3,7 @@
     margin: 0;
     padding: 0;
   }
-  
+
   :root {
     --bg: #080b0f;
     --bg2: #0d1117;
@@ -24,6 +24,24 @@
   html {
     scroll-behavior: smooth;
   }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+      scroll-behavior: auto !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
   
   /* Visible solo para lectores de pantalla */
   .sr-only {
@@ -42,20 +60,6 @@
     overflow-x: hidden;
   }
   
-  .cursor-blink {
-    display: inline-block;
-    width: 3px;
-    height: 0.85em;
-    background: var(--accent);
-    margin-left: 4px;
-    animation: blink 1s step-end infinite;
-    vertical-align: text-bottom;
-  }
-  
-  @keyframes blink {
-    50% { opacity: 0; }
-  }
-  
   .fade-in {
     opacity: 0;
     transform: translateY(24px);
@@ -66,4 +70,4 @@
     opacity: 1;
     transform: translateY(0);
   }
-  
+

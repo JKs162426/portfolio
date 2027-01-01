@@ -33,7 +33,7 @@ describe("App", () => {
   it("recuerda el idioma elegido y actualiza <html lang>", async () => {
     const user = userEvent.setup();
     renderAt("/no-existe");
-    await user.click(screen.getByRole("button", { name: "ES" }));
+    await user.click(screen.getByRole("button", { name: /^ES\b/ }));
 
     expect(await screen.findByRole("heading", { name: "Página no encontrada" })).toBeTruthy();
     expect(JSON.parse(localStorage.getItem("lang"))).toBe("es");
