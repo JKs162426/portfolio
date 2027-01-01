@@ -146,7 +146,6 @@ const content = {
       cv: "Download CV ↓",
     },
     footer: {
-      left: "© 2026",
       right: "Built with React · No templates.",
     },
     todo: {
@@ -506,7 +505,6 @@ const content = {
       cv: "Descargar CV ↓",
     },
     footer: {
-      left: "© 2026",
       right: "Hecho con React · Sin plantillas.",
     },
     todo: {
