@@ -1,6 +1,12 @@
 const content = {
   en: {
     nav: ["about", "skills", "projects", "contact", "lab"],
+    navA11y: {
+      label: "Main navigation",
+      language: "Change language",
+      openMenu: "Open menu",
+      closeMenu: "Close menu",
+    },
     loading: "Loading...",
     notFound: {
       title: "Page not found",
@@ -140,7 +146,6 @@ const content = {
       cv: "Download CV ↓",
     },
     footer: {
-      left: "© 2026",
       right: "Built with React · No templates.",
     },
     todo: {
@@ -354,6 +359,12 @@ const content = {
     },
   },
   es: {
+    navA11y: {
+      label: "Navegación principal",
+      language: "Cambiar idioma",
+      openMenu: "Abrir menú",
+      closeMenu: "Cerrar menú",
+    },
     nav: ["sobre mí", "habilidades", "proyectos", "contacto", "lab"],
     loading: "Cargando...",
     notFound: {
@@ -494,7 +505,6 @@ const content = {
       cv: "Descargar CV ↓",
     },
     footer: {
-      left: "© 2026",
       right: "Hecho con React · Sin plantillas.",
     },
     todo: {

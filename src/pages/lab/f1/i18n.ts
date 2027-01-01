@@ -8,6 +8,7 @@ const en = {
   sub: "Formula 1 calendar, results and championships — every season since 1950.",
   source: "Data: Jolpica-F1 (Ergast)",
   docTitle: (season: number) => `Pit Wall · F1 ${season} | Jesus Figueroa`,
+  docDescription: (season: number) => `Pit Wall · ${season} season Formula 1 calendar, race results, and standings.`,
   locale: "en-US",
   season: "Season",
   views: {
@@ -116,6 +117,7 @@ const es: Messages = {
   sub: "Calendario, resultados y campeonatos de Fórmula 1 — todas las temporadas desde 1950.",
   source: "Datos: Jolpica-F1 (Ergast)",
   docTitle: (season) => `Pit Wall · F1 ${season} | Jesus Figueroa`,
+  docDescription: (season) => `Pit Wall · calendario, resultados y clasificaciones de Fórmula 1 de la temporada ${season}.`,
   locale: "es-ES",
   season: "Temporada",
   views: {

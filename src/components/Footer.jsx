@@ -8,7 +8,7 @@ function Footer() {
 
   return (
     <footer className="footer">
-      <span className="footer-text">{t.left} <span className="accent-text">Jesus</span></span>
+      <span className="footer-text">© {new Date().getFullYear()} <span className="accent-text">Jesus</span></span>
       <span className="footer-text">{t.right}</span>
     </footer>
   )
