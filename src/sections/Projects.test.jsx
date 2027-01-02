@@ -85,9 +85,9 @@ describe("<Projects />", () => {
     renderProjects();
     const titles = screen.getAllByRole("heading", { level: 3 }).map((h) => h.textContent);
     expect(titles).toEqual([
-      "Detalles DanKar", "Accanto", "Matchday", "Glossia",
+      "Detalles DanKar", "Matchday", "Glossia", "Lunar Landing Site Navigator",
       "More projects",
-      "Lunar Landing Site Navigator", "SimpleDev", "GymLog", "Sacrament Meeting Program",
+      "SimpleDev", "GymLog", "Sacrament Meeting Program",
     ]);
   });
 
@@ -97,7 +97,6 @@ describe("<Projects />", () => {
     // Solo la insignia: en GymLog un punto de la tarjeta repite "Team project"
     const badge = { selector: ".project-badge" };
     expect(within(card("Detalles DanKar")).getByText("Real client", badge)).toBeTruthy();
-    expect(within(card("Accanto")).getByText("Concept project", badge)).toBeTruthy();
     expect(within(card("GymLog")).getByText("Team project", badge)).toBeTruthy();
     expect(within(card("Lunar Landing Site Navigator")).getByText("NASA Space Apps", badge)).toBeTruthy();
     expect(within(card("SimpleDev")).getByText("MLH Hack Week", badge)).toBeTruthy();
@@ -129,7 +128,7 @@ describe("<Projects />", () => {
     const link = within(card("Detalles DanKar")).getByRole("link", { name: "→ Case study" });
     expect(link.getAttribute("href")).toBe("/projects/dankar");
     expect(link.getAttribute("target")).toBeNull();
-    expect(within(card("Accanto")).queryByRole("link", { name: /Case study/ })).toBeNull();
+    expect(within(card("Glossia")).queryByRole("link", { name: /Case study/ })).toBeNull();
   });
 
   it("Matchday enlaza dentro del sitio y el resto abre en otra pestaña", () => {
@@ -138,7 +137,7 @@ describe("<Projects />", () => {
       within(screen.getByRole("heading", { name: title }).closest("article")).getByRole("link", { name: "↗ Live" });
     expect(live("Matchday").getAttribute("href")).toBe("/lab/football");
     expect(live("Matchday").getAttribute("target")).toBeNull();
-    expect(live("Accanto").getAttribute("target")).toBe("_blank");
-    expect(live("Accanto").getAttribute("rel")).toBe("noreferrer");
+    expect(live("Glossia").getAttribute("target")).toBe("_blank");
+    expect(live("Glossia").getAttribute("rel")).toBe("noreferrer");
   });
 });
