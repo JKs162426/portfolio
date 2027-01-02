@@ -30,9 +30,6 @@ export const featured = [
     github: "https://github.com/JKs162426/glossia-v2",
     live: "https://glossia-v2.onrender.com",
   },
-];
-
-export const more = [
   {
     key: "lunar",
     title: "Lunar Landing Site Navigator",
@@ -41,6 +38,9 @@ export const more = [
     github: "https://github.com/JKs162426/lunar-landing-site-navigator",
     live: "https://lunar-landing-site-navigator-indol.vercel.app",
   },
+];
+
+export const more = [
   {
     key: "simpledev",
     title: "SimpleDev",

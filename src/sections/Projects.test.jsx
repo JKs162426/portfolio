@@ -85,9 +85,9 @@ describe("<Projects />", () => {
     renderProjects();
     const titles = screen.getAllByRole("heading", { level: 3 }).map((h) => h.textContent);
     expect(titles).toEqual([
-      "Detalles DanKar", "Matchday", "Glossia",
+      "Detalles DanKar", "Matchday", "Glossia", "Lunar Landing Site Navigator",
       "More projects",
-      "Lunar Landing Site Navigator", "SimpleDev", "GymLog", "Sacrament Meeting Program",
+      "SimpleDev", "GymLog", "Sacrament Meeting Program",
     ]);
   });
 
