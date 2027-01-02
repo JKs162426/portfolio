@@ -72,7 +72,6 @@ const content = {
       caseStudy: "→ Case study",
       shotAlt: {
         dankar: "Detalles DanKar storefront showing custom order steps and its accessory catalog.",
-        accanto: "Accanto restaurant landing page with reservation buttons and an illustrated Turin scene.",
         matchday: "Matchday dashboard showing Premier League standings and competition navigation.",
         glossia: "Glossia learning path for Chinese, with A1 progress and completed lessons.",
         lunar: "Lunar landing site comparison dashboard with candidate sites, rankings, and sunlight charts.",
@@ -83,7 +82,6 @@ const content = {
       moreTitle: "More projects",
       badges: {
         client: "Real client",
-        concept: "Concept project",
         team: "Team project",
         hackathon: "NASA Space Apps",
         mlh: "MLH Hack Week",
@@ -96,11 +94,6 @@ const content = {
           { label: "Need", text: "Help a handmade accessories shop sell online and manage its catalog." },
           { label: "Built", text: "A React storefront, WhatsApp cart checkout, and JWT-protected admin with image-based AI descriptions." },
           { label: "In use", text: "Live in production in Pariaguán, Venezuela: customers send a complete order in one WhatsApp message, and the owner manages products and daily prices in bolívares and dollars." },
-        ],
-        accanto: [
-          { label: "Scenario", text: "A fictional Turin restaurant needs bilingual reservations and staff tools." },
-          { label: "Built", text: "An Italian/English booking flow, availability checks, admin reports, CSV export, and reminder emails." },
-          { label: "Key detail", text: "Double-booking protection and security controls including CSRF protection, rate limits, and CSP." },
         ],
         matchday: [
           { label: "Need", text: "Follow standings, fixtures, and results from Europe's top five leagues, the Champions League, and the Copa Libertadores." },
@@ -431,7 +424,6 @@ const content = {
       caseStudy: "→ Caso de estudio",
       shotAlt: {
         dankar: "Tienda Detalles DanKar con pasos para hacer pedidos y catálogo de accesorios.",
-        accanto: "Página de Accanto con botones para reservar y una ilustración de Turín.",
         matchday: "Panel de Matchday con la clasificación de la Premier League y navegación de competiciones.",
         glossia: "Camino de aprendizaje de Glossia para chino, con el progreso de A1 y lecciones completadas.",
         lunar: "Panel para comparar sitios de alunizaje con ubicaciones candidatas, clasificación y gráficos solares.",
@@ -442,7 +434,6 @@ const content = {
       moreTitle: "Más proyectos",
       badges: {
         client: "Cliente real",
-        concept: "Proyecto de concepto",
         team: "Proyecto en equipo",
         hackathon: "NASA Space Apps",
         mlh: "MLH Hack Week",
@@ -455,11 +446,6 @@ const content = {
           { label: "Necesidad", text: "Ayudar a una tienda artesanal a vender en línea y gestionar su catálogo." },
           { label: "Construí", text: "Una tienda en React, carrito que prepara el pedido para WhatsApp y panel protegido con JWT e IA para describir productos desde sus fotos." },
           { label: "En uso", text: "En producción en Pariaguán, Venezuela: los clientes envían el pedido completo en un solo mensaje de WhatsApp, y la dueña gestiona productos y precios diarios en bolívares y dólares." },
-        ],
-        accanto: [
-          { label: "Escenario", text: "Un restaurante ficticio de Turín necesita reservas bilingües y herramientas para el personal." },
-          { label: "Construí", text: "Reservas en italiano e inglés, consulta de disponibilidad, panel administrativo, reportes, exportación CSV y recordatorios por email." },
-          { label: "Detalle clave", text: "Protección contra reservas duplicadas y controles de seguridad como CSRF, límites de intentos y CSP." },
         ],
         matchday: [
           { label: "Necesidad", text: "Consultar clasificación, calendario y resultados de las cinco grandes ligas europeas, la Champions League y la Copa Libertadores." },

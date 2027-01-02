@@ -3,7 +3,7 @@
 // badges[badge] para la etiqueta y notes[key] para avisos.
 // La captura de cada tarjeta es public/projects/{key}.webp (960×600).
 // caseStudy: ruta interna al caso de estudio (textos en data/caseStudies.js).
-// badge: "client" (cliente real) · "concept" (proyecto de concepto) · "team"
+// badge: "client" (cliente real) · "team"
 // · "hackathon" (NASA Space Apps) · "mlh" (MLH Global Hack Week)
 export const featured = [
   {
@@ -14,14 +14,6 @@ export const featured = [
     github: "https://github.com/JKs162426/danikar",
     live: "https://dankar.vercel.app",
     caseStudy: "/projects/dankar",
-  },
-  {
-    key: "accanto",
-    title: "Accanto",
-    badge: "concept",
-    tags: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Zod", "Tailwind CSS"],
-    github: "https://github.com/JKs162426/accanto",
-    live: "https://accanto-psi.vercel.app",
   },
   {
     key: "matchday",
